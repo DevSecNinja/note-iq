@@ -19,4 +19,6 @@ jobs:
     with:
       # renovate: datasource=github-releases depName=jdx/mise
       mise-version: "2026.10.14"
+      # A failing linter fails the run, not only gitleaks.
+      lint-fail-on-error: true
       lint-go: false
